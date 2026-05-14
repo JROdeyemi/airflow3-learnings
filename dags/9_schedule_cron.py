@@ -8,7 +8,7 @@ from airflow.timetables.trigger import CronTriggerTimetable
         schedule=CronTriggerTimetable("0 16 * * MON-FRI", timezone="GMT"),
         end_date=datetime(year=2026, month=5, day=15, tz="GMT"),
         is_paused_upon_creation=False, 
-        catchup=True
+        catchup=False
 )
 def cron_schedule_dag(): 
 

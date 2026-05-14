@@ -14,7 +14,7 @@ special_dates = EventsTimetable(event_dates=[
         schedule=special_dates,
         start_date=datetime(year=2026, month=5, day=1, tz="GMT"),
         end_date=datetime(year=2026, month=5, day=31, tz="GMT"),
-        catchup=True
+        catchup=False
 )
 
 def special_dates_dag():

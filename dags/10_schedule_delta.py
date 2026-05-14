@@ -8,7 +8,7 @@ from airflow.timetables.trigger import DeltaTriggerTimetable
         schedule=DeltaTriggerTimetable(duration(days=3)),
         end_date=datetime(year=2026, month=5, day=15, tz="GMT"),
         is_paused_upon_creation=False, 
-        catchup=True
+        catchup=False
 )
 def delta_schedule_dag(): 
 

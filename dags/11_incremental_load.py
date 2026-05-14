@@ -6,7 +6,7 @@ from airflow.timetables.interval import CronDataIntervalTimetable
         dag_id="incremental_load_dag",
         schedule=CronDataIntervalTimetable("@daily", timezone="GMT"),
         start_date=datetime(year=2026, month=5, day=1, tz="GMT"),
-        catchup=True
+        catchup=False
 )
 
 def incremental_load_dag():

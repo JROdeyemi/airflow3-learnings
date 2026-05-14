@@ -6,7 +6,7 @@ from pendulum import datetime
         start_date=datetime(year=2026, month=5, day=1, tz="GMT"),
         schedule="@daily",
         is_paused_upon_creation=False, 
-        catchup=True
+        catchup=False
 )
 def first_schedule_dag(): 
 
